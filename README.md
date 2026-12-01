@@ -154,6 +154,8 @@ More detail (data model, reminder pipeline, subscription state machine, security
 
 Questions about the project are welcome through the [NumStock website](https://numstock.slackroid.com).
 
+Related project: [Slackroid Tools](https://github.com/gaurav9968/slackroid-tools)
+
 ## License
 
 © 2026 Gaurav Bansal / Slackroid. **All rights reserved.** This repository is published for portfolio and evaluation purposes only. See [LICENSE](LICENSE).
