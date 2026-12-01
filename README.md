@@ -154,7 +154,7 @@ More detail (data model, reminder pipeline, subscription state machine, security
 
 Questions about the project are welcome through the [NumStock website](https://numstock.slackroid.com).
 
-Related projects: [Slackroid Web](https://github.com/gaurav9968/slackroid-web) · [Slackroid Tools](https://github.com/gaurav9968/slackroid-tools) · [SlackPass](https://github.com/gaurav9968/slackpass) · [Slackroid Marketplace](https://github.com/gaurav9968/slackroid-marketplace)
+Related projects: [Slackroid Web](https://github.com/gaurav9968/slackroid-web) · [Slackroid Tools](https://github.com/gaurav9968/slackroid-tools) · [SlackPass](https://github.com/gaurav9968/slackpass) · [Slackroid Marketplace](https://github.com/gaurav9968/slackroid-marketplace) · [Slackway](https://github.com/gaurav9968/slackway)
 
 ## License
 
